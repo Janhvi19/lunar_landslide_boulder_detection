@@ -67,14 +67,3 @@ The scripts will generate:
 - **Landslide overlay** (`landslide_overlay.png`)
 
 ---
-
-## Example Detection Results
-| Feature      | Mask                  | Overlay                  |
-|--------------|----------------------|--------------------------|
-| Boulder      | ![](outputs/boulder_mask.png) | ![](outputs/boulder_overlay.png) |
-| Landslide    | ![](outputs/landslide_mask.png) | ![](outputs/landslide_overlay.png) |
-
----
-
-## License
-MIT License
